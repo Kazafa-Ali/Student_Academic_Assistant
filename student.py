@@ -8,3 +8,9 @@ class Student:
         self.attendance = attendance
         self.cgpa = cgpa
         self.weak_subjects = weak_subjects
+    
+    #instance method to display the student details
+    def get_summary(self):
+        return f"Student ID: {self.student_id}\nName: {self.name}\nDepartment: {self.department}\nSemester: {self.semester}\nAttendance: {self.attendance}%\nCGPA: {self.cgpa}\nWeak Subjects: {', '.join(self.weak_subjects)}"
+    
+    
